@@ -6,7 +6,7 @@ In Terminal, run this as your usual Mac user without `sudo`.
 curl -fsSL https://wozi-x.github.io/mac | /bin/bash -p
 ```
 
-- **1 · Work** runs the [public installer](https://github.com/wozi-x/PKGMacSetupPublic) without a personal GitHub login.
+- **1 · Work** runs the [public installer](https://github.com/wozi-x/MacSetupWork) without a personal GitHub login.
 - **2 · Personal** sets up private apps and development tools. GitHub sign-in is required.
 
 To check an existing Mac without installing anything, run
